@@ -1,0 +1,14 @@
+haystack-ai==3.6.0
+docling==2.159.1
+docling-core[chunking-openai]==2.110.0
+tiktoken==0.14.0
+onnxruntime==1.32.0
+openai==3.68.0
+pinecone==11.0.0
+pyTelegramBotAPI==4.38.0
+python-dotenv==1.2.4
+requests==2.34.2
+Pillow==13.0.0
+docstring-parser==0.18.0
+httpx==0.29.0
+rapidocr==3.10.1
